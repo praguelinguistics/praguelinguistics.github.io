@@ -4,18 +4,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
   </url>
   <url><loc>https://praguelinguistics.com/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
   </url>
   <url><loc>https://praguelinguistics.com/cs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/sk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
   </url>
   <url><loc>https://praguelinguistics.com/certified-translations/</loc>
@@ -40,18 +50,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/genealogy-translation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/ahnenforschung/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/genealogicke-preklady/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/genealogicke-preklady/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/genealogy-translation/"/>
   </url>
   <url><loc>https://praguelinguistics.com/de/ahnenforschung/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/genealogy-translation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/ahnenforschung/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/genealogicke-preklady/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/genealogicke-preklady/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/genealogy-translation/"/>
   </url>
   <url><loc>https://praguelinguistics.com/cs/genealogicke-preklady/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/genealogy-translation/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/ahnenforschung/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/genealogicke-preklady/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/genealogicke-preklady/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/genealogy-translation/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/sk/genealogicke-preklady/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/genealogy-translation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/ahnenforschung/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/genealogicke-preklady/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/genealogicke-preklady/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/genealogy-translation/"/>
   </url>
 </urlset>
