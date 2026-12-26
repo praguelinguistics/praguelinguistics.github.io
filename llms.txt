@@ -1,11 +1,26 @@
 # Prague Linguistics
 
-> Prague Linguistics, s.r.o. is a senior-led language company in Prague, Czechia. It offers Czech and Slovak translation, localization and copywriting in combination with English, German and French; sworn and certified translations for official use; genealogical translation of old Czech and German records; and conversational AI work for multilingual chatbots and voice assistants.
+> Prague Linguistics, s.r.o. is a senior-led language company in Prague, Czechia. It offers Czech and Slovak translation, localization and copywriting in combination with English, German and French. It also produces sworn and certified translations for official use, translates old Czech and German records for family historians, and does conversational AI work for multilingual chatbots and voice assistants.
+
+## Key facts
+- Founder and managing director: Daniel Šebesta (also written Daniel Sebesta), Chartered Linguist, Fellow of the Chartered Institute of Linguists (CIOL) and of the Institute of Translation and Interpreting (ITI).
+- Sworn translator under Czech law (registered with the Czech Ministry of Justice) for Czech–English and Czech–German.
+- Publicly appointed and sworn translator for Czech under German law, appointed in Saxony (Higher Regional Court of Dresden). This covers Czech–German only.
+- Certified translations into English for the UK (ITI seal) and to US standards (the translator's certificate that USCIS requires).
+- Sworn and certified translations are made, signed and sealed by the translator personally and sent on paper by post, free of charge within Europe.
+- Quotes: send a scan or photo of the document to czech@praguelinguistics.com. Every job is quoted individually and in advance.
+- Company: Prague Linguistics, s.r.o., Pod Dvorem 468/4, 162 00 Praha 6, Czechia. Company ID (IČO) 14443317, registered with the Municipal Court in Prague, Section C, File 365714.
+
+## Not offered
+- Genealogical research as a full service (the company reads and translates records the client has found).
+- Electronically signed sworn translations.
+- Notarization of translations in the United States.
+- Certifying translations made by someone else.
 
 ## Services
-- [Home (English)](https://praguelinguistics.com/): translation, localization and copywriting; conversational AI (chatbot prompt engineering for multilingual chatbots and voice assistants)
-- [Sworn & certified translations](https://praguelinguistics.com/certified-translations/): sworn translations Czech–English and Czech–German under Czech law, Czech–German under German law; certified English translations for the UK (ITI seal) and the US (USCIS standard)
-- [Genealogical translation](https://praguelinguistics.com/genealogy-translation/): parish registers, letters and certificates from Bohemia, Moravia, Silesia and Slovakia; Kurrent deciphered
+- [Home (English)](https://praguelinguistics.com/): translation, localization and copywriting, and conversational AI (chatbot prompt engineering, knowledge design and language quality for multilingual chatbots and voice assistants)
+- [Sworn and certified translations](https://praguelinguistics.com/certified-translations/)
+- [Genealogical translation](https://praguelinguistics.com/genealogy-translation/): parish registers, letters and certificates from Bohemia, Moravia, Silesia and Slovakia, with Kurrent deciphered
 
 ## Other languages
 - [Deutsch](https://praguelinguistics.com/de/) · [Beglaubigte Übersetzungen](https://praguelinguistics.com/de/beglaubigte-uebersetzungen/) · [Ahnenforschung](https://praguelinguistics.com/de/ahnenforschung/)
@@ -14,4 +29,3 @@
 ## Contact
 - Email: czech@praguelinguistics.com
 - Phone: +420 776 168 171
-- Prague Linguistics, s.r.o., Pod Dvorem 468/4, 162 00 Praha 6, Czechia (IČO 14443317)
