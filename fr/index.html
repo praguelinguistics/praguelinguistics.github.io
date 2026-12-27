@@ -3,10 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex"><!-- remove once a native speaker has proofread the page -->
 <title>Traduction vers le tchèque et le slovaque, IA conversationnelle | Prague Linguistics</title>
 <meta name="description" content="Traduction du français vers le tchèque et le slovaque, localisation, rédaction, relecture et IA conversationnelle pour chatbots et assistants vocaux multilingues.">
 <link rel="canonical" href="https://praguelinguistics.com/fr/">
+<link rel="alternate" hreflang="en" href="https://praguelinguistics.com/">
+<link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/">
+<link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/">
+<link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/">
+<link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/">
+<link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Prague Linguistics">
@@ -191,6 +196,20 @@
   <div class="wrap narrow">
     <h2>Parlons de <span class="acc">votre projet</span></h2>
     <p class="sub">Dites-nous ce que vous souhaitez accomplir. Nous vous répondons généralement dans la journée (jours ouvrés), avec un plan clair et des prix transparents. Qu’il s’agisse d’une fiche produit, d’une campagne ciblée ou d’un chatbot multilingue, nous sommes là pour que votre message porte. Vous pouvez nous écrire en français.</p>
+    <form class="cform" method="post" action="https://script.google.com/macros/s/AKfycbygb7TdK-vd45wwDgPuvEhopRN7IDYdeN3eDkXIoQFbRht5sS1vUYVcitFI2d9Ld6Mogg/exec" data-endpoint="https://script.google.com/macros/s/AKfycbygb7TdK-vd45wwDgPuvEhopRN7IDYdeN3eDkXIoQFbRht5sS1vUYVcitFI2d9Ld6Mogg/exec" data-sending="Envoi en cours…" data-ok="Merci. Votre message a bien été envoyé et nous vous répondrons par e-mail." data-err="Le message n’a malheureusement pas pu être envoyé. Merci de nous écrire à czech@praguelinguistics.com." data-big="Les fichiers sont trop volumineux. Merci de ne pas dépasser 10 Mo au total ou de nous les envoyer par e-mail.">
+      <input type="hidden" name="lang" value="fr">
+      <input type="hidden" name="t" value="">
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="row2">
+        <div><label for="cf-name">Votre nom</label><input id="cf-name" name="name" type="text" autocomplete="name" maxlength="200" required></div>
+        <div><label for="cf-email">Votre adresse e-mail</label><input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      </div>
+      <div><label for="cf-msg">Comment pouvons-nous vous aider ?</label><textarea id="cf-msg" name="message" maxlength="5000" required></textarea></div>
+      <div><label for="cf-files">Documents (facultatif)</label><input id="cf-files" name="files" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.tif,.tiff,.doc,.docx,.odt,.rtf" aria-describedby="cf-fhint"><p class="hint" id="cf-fhint">PDF, photos ou fichiers Word, 5 fichiers au maximum, 10 Mo au total. En joignant des documents, vous consentez explicitement à ce que nous traitions les données personnelles qu’ils contiennent, y compris des données sensibles comme les données de santé, pour établir un devis et réaliser votre traduction, comme le décrit <a href="confidentialite/">notre politique de confidentialité</a>.</p></div>
+      <div class="actions"><button type="submit">Envoyer le message</button><p class="status" role="status" aria-live="polite"></p></div>
+      <p class="fine">Comment nous traitons vos données et vos documents : <a href="confidentialite/">Politique de confidentialité</a></p>
+    </form>
+    <p class="or">Vous pouvez aussi nous écrire ou nous appeler directement :</p>
     <div class="lines">
       <a href="mailto:czech@praguelinguistics.com">czech@praguelinguistics.com</a>
       <a href="tel:+420776168171">+420 776 168 171</a>
@@ -223,8 +242,44 @@
         <p>Immatriculée au registre du commerce tenu par le tribunal municipal de Prague, section C, dossier 365714</p>
       </div>
     </div>
-    <div class="legal">© 2026 Prague Linguistics, s.r.o. Tous droits réservés.</div>
+    <div class="legal">© 2026 Prague Linguistics, s.r.o. Tous droits réservés. · <a class="pol" href="confidentialite/">Politique de confidentialité</a></div>
   </div>
 </footer>
+<script>
+(function () {
+  var f = document.querySelector('.cform');
+  if (!f || !window.fetch || !window.FileReader || !window.Promise) return;
+  var s = f.querySelector('.status'), b = f.querySelector('button'), MAX = 10 * 1024 * 1024;
+  function el(n) { return f.elements.namedItem(n); }
+  el('t').value = Date.now();
+  function read(file) {
+    return new Promise(function (res, rej) {
+      var r = new FileReader();
+      r.onload = function () { res({ name: file.name, type: file.type || 'application/octet-stream', data: String(r.result).split(',')[1] || '' }); };
+      r.onerror = rej;
+      r.readAsDataURL(file);
+    });
+  }
+  function show(cls, msg) { s.className = 'status' + (cls ? ' ' + cls : ''); s.textContent = msg; }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var list = el('files') ? Array.prototype.slice.call(el('files').files) : [];
+    var total = list.reduce(function (a, x) { return a + x.size; }, 0);
+    if (list.length > 5 || total > MAX) { show('err', f.dataset.big); return; }
+    b.disabled = true; show('', f.dataset.sending);
+    Promise.all(list.map(read)).then(function (files) {
+      var d = { lang: el('lang').value, page: location.pathname, t: el('t').value, website: el('website').value,
+                name: el('name').value, email: el('email').value, message: el('message').value, files: files };
+      return fetch(f.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) });
+    }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) throw new Error('not ok');
+        f.reset(); el('t').value = Date.now(); show('ok', f.dataset.ok);
+      })
+      .catch(function () { show('err', f.dataset.err); })
+      .then(function () { b.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>
