@@ -46,7 +46,7 @@
     <h1>Soudní překlady, <span class="grad">jak mají být</span></h1>
     <p class="lead">Soudní překlady čeština ⇄ angličtina a čeština ⇄ němčina a ověřené překlady pro USA a Velkou Británii. Vyhotovené, podepsané a opatřené pečetí přímo překladatelem a doručené zdarma poštou kamkoli v Evropě.</p>
     <div class="ctas">
-      <a class="btn primary" href="mailto:czech@praguelinguistics.com?subject=Popt%C3%A1vka%20soudn%C3%ADho%20p%C5%99ekladu">Poptat překlad →</a>
+      <a class="btn primary" href="#contact">Poptat překlad →</a>
       <a class="btn" href="#postup">Jak to funguje</a>
     </div>
     <p class="mailhint">nebo napište na <a href="mailto:czech@praguelinguistics.com?subject=Popt%C3%A1vka%20soudn%C3%ADho%20p%C5%99ekladu">czech@praguelinguistics.com</a></p>
@@ -163,6 +163,20 @@
   <div class="wrap narrow">
     <h2>Poptat <span class="acc">překlad</span></h2>
     <p class="sub">Pošlete nám sken dokumentu a napište, jakému příjemci ho budete předkládat. Ozveme se vám s cenou a termínem dodání.</p>
+    <form class="cform" method="post" action="https://script.google.com/macros/s/AKfycbygb7TdK-vd45wwDgPuvEhopRN7IDYdeN3eDkXIoQFbRht5sS1vUYVcitFI2d9Ld6Mogg/exec" data-endpoint="https://script.google.com/macros/s/AKfycbygb7TdK-vd45wwDgPuvEhopRN7IDYdeN3eDkXIoQFbRht5sS1vUYVcitFI2d9Ld6Mogg/exec" data-sending="Odesílá se…" data-ok="Děkujeme. Zpráva je odeslaná, odpovíme vám e-mailem." data-err="Zprávu se bohužel nepodařilo odeslat. Napište nám prosím na czech@praguelinguistics.com." data-big="Soubory jsou příliš velké. Přiložte prosím celkem nejvýše 10 MB, nebo nám je pošlete e-mailem.">
+      <input type="hidden" name="lang" value="cs">
+      <input type="hidden" name="t" value="">
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="row2">
+        <div><label for="cf-name">Jméno</label><input id="cf-name" name="name" type="text" autocomplete="name" maxlength="200" required></div>
+        <div><label for="cf-email">E-mail</label><input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      </div>
+      <div><label for="cf-msg">S čím vám můžeme pomoci?</label><textarea id="cf-msg" name="message" maxlength="5000" required></textarea></div>
+      <div><label for="cf-files">Dokumenty (nepovinné)</label><input id="cf-files" name="files" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.tif,.tiff,.doc,.docx,.odt,.rtf" aria-describedby="cf-fhint"><p class="hint" id="cf-fhint">PDF, fotografie nebo soubory Word, nejvýše 5 souborů a celkem 10 MB. Přiložením dokumentů výslovně souhlasíte s tím, že osobní údaje v nich, včetně citlivých údajů, například o zdraví, zpracujeme k přípravě nabídky a překladu, jak popisují <a href="../ochrana-osobnich-udaju/">naše zásady ochrany osobních údajů</a>.</p></div>
+      <div class="actions"><button type="submit">Odeslat zprávu</button><p class="status" role="status" aria-live="polite"></p></div>
+      <p class="fine">Jak zacházíme s vašimi údaji a dokumenty: <a href="../ochrana-osobnich-udaju/">Zásady ochrany osobních údajů</a></p>
+    </form>
+    <p class="or">Můžete nám také rovnou napsat nebo zavolat:</p>
     <div class="lines">
       <a href="mailto:czech@praguelinguistics.com?subject=Popt%C3%A1vka%20soudn%C3%ADho%20p%C5%99ekladu">czech@praguelinguistics.com</a>
       <a href="tel:+420776168171">+420 776 168 171</a>
@@ -195,8 +209,44 @@
         <p>Zapsaná v obchodním rejstříku vedeném Městským soudem v Praze, oddíl C, vložka 365714</p>
       </div>
     </div>
-    <div class="legal">© 2026 Prague Linguistics, s.r.o. Všechna práva vyhrazena.</div>
+    <div class="legal">© 2026 Prague Linguistics, s.r.o. Všechna práva vyhrazena. · <a class="pol" href="../ochrana-osobnich-udaju/">Zásady ochrany osobních údajů</a></div>
   </div>
 </footer>
+<script>
+(function () {
+  var f = document.querySelector('.cform');
+  if (!f || !window.fetch || !window.FileReader || !window.Promise) return;
+  var s = f.querySelector('.status'), b = f.querySelector('button'), MAX = 10 * 1024 * 1024;
+  function el(n) { return f.elements.namedItem(n); }
+  el('t').value = Date.now();
+  function read(file) {
+    return new Promise(function (res, rej) {
+      var r = new FileReader();
+      r.onload = function () { res({ name: file.name, type: file.type || 'application/octet-stream', data: String(r.result).split(',')[1] || '' }); };
+      r.onerror = rej;
+      r.readAsDataURL(file);
+    });
+  }
+  function show(cls, msg) { s.className = 'status' + (cls ? ' ' + cls : ''); s.textContent = msg; }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var list = el('files') ? Array.prototype.slice.call(el('files').files) : [];
+    var total = list.reduce(function (a, x) { return a + x.size; }, 0);
+    if (list.length > 5 || total > MAX) { show('err', f.dataset.big); return; }
+    b.disabled = true; show('', f.dataset.sending);
+    Promise.all(list.map(read)).then(function (files) {
+      var d = { lang: el('lang').value, page: location.pathname, t: el('t').value, website: el('website').value,
+                name: el('name').value, email: el('email').value, message: el('message').value, files: files };
+      return fetch(f.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) });
+    }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) throw new Error('not ok');
+        f.reset(); el('t').value = Date.now(); show('ok', f.dataset.ok);
+      })
+      .catch(function () { show('err', f.dataset.err); })
+      .then(function () { b.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>
