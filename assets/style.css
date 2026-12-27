@@ -254,3 +254,25 @@ h3 { font-size: 20px; line-height: 1.3; margin: 0 0 8px; }
 #team h2 { max-width: 900px; margin-bottom: 28px; }
 .skip { position: absolute; left: -9999px; top: 8px; z-index: 100; background: #fff; padding: 8px 14px; border-radius: 8px; box-shadow: var(--shadow-sm); }
 .skip:focus { left: 12px; }
+
+/* ---------- 27 Dec 2026: more contrast, less empty white ---------- */
+.band { padding: clamp(48px, 6vw, 84px) 0; }
+.sub { margin-bottom: 32px; }
+.card { padding: 26px; }
+.band.tint { background: #edf4f3; }
+.band.tint .card, .band.tint .seal, .band.tint .steps li, .band.tint .faq details, .band.tint .cred { background: #fff; }
+/* a section that holds only a note box gets a slim band */
+.band:has(> .wrap > .note:only-child) { padding: clamp(24px, 3vw, 36px) 0; }
+.note { background: #e2f1ee; }
+/* contact: a coloured closing band that pulls the eye to the call to action */
+.band.contact, .band.tint.contact { background: linear-gradient(135deg, #0d7d70, #0a5f56); color: #fff; }
+.band.contact h2 { color: #fff; }
+.band.contact h2 .acc { color: #9ff0e4; }
+.band.contact .sub { color: #d3eee9; }
+.band.contact .lines a { color: #fff; border-bottom-color: #7fe0d3; }
+.band.contact .lines a:hover { color: #9ff0e4; }
+/* labelled facts inside the certification cards */
+.facts { margin: 4px 0 0; display: grid; gap: 12px; }
+.facts dt { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-ink); margin: 0 0 2px; }
+.facts dd { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.5; }
+.facts dt:first-child + dd { color: var(--ink); font-weight: 600; }
