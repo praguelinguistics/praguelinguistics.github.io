@@ -3,6 +3,7 @@
   <url><loc>https://praguelinguistics.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
@@ -10,6 +11,7 @@
   <url><loc>https://praguelinguistics.com/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
@@ -17,6 +19,7 @@
   <url><loc>https://praguelinguistics.com/cs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
@@ -24,6 +27,15 @@
   <url><loc>https://praguelinguistics.com/sk/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/"/>
@@ -73,5 +85,45 @@
     <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/genealogicke-preklady/"/>
     <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/genealogicke-preklady/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/genealogy-translation/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/ochrana-osobnich-udaju/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/ochrana-osobnych-udajov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/privacy/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/de/datenschutz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/ochrana-osobnich-udaju/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/ochrana-osobnych-udajov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/privacy/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/fr/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/ochrana-osobnich-udaju/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/ochrana-osobnych-udajov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/privacy/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/cs/ochrana-osobnich-udaju/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/ochrana-osobnich-udaju/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/ochrana-osobnych-udajov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/privacy/"/>
+  </url>
+  <url><loc>https://praguelinguistics.com/sk/ochrana-osobnych-udajov/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://praguelinguistics.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://praguelinguistics.com/de/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://praguelinguistics.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://praguelinguistics.com/cs/ochrana-osobnich-udaju/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://praguelinguistics.com/sk/ochrana-osobnych-udajov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://praguelinguistics.com/privacy/"/>
   </url>
 </urlset>
