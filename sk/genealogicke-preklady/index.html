@@ -48,7 +48,7 @@
     <h1>Rodinné dokumenty, <span class="grad">ktoré konečne prečítate</span></h1>
     <p class="lead">Matriky, listy, listiny aj sčítacie hárky, v ktorých zostala stopa po vašich predkoch. Rozlúštime staré písmo vrátane nemeckého kurentu a text preložíme do zrozumiteľnej slovenčiny.</p>
     <div class="ctas">
-      <a class="btn primary" href="mailto:slovak@praguelinguistics.com?subject=Dopyt%20%E2%80%93%20genealogick%C3%BD%20preklad">Poslať sken →</a>
+      <a class="btn primary" href="#contact">Poslať sken →</a>
       <a class="btn" href="#example">Ukážka</a>
     </div>
     <p class="mailhint">alebo napíšte na <a href="mailto:slovak@praguelinguistics.com?subject=Dopyt%20%E2%80%93%20genealogick%C3%BD%20preklad">slovak@praguelinguistics.com</a></p>
@@ -135,6 +135,20 @@
   <div class="wrap narrow">
     <h2>Máte niečo, <span class="acc">čo sa nedá prečítať?</span></h2>
     <p class="sub">Pošlite nám sken a napíšte, čo v ňom hľadáte. Dáme vám vedieť, či ho prečítame a koľko by to stálo.</p>
+    <form class="cform" method="post" action="https://script.google.com/macros/s/AKfycbygb7TdK-vd45wwDgPuvEhopRN7IDYdeN3eDkXIoQFbRht5sS1vUYVcitFI2d9Ld6Mogg/exec" data-endpoint="https://script.google.com/macros/s/AKfycbygb7TdK-vd45wwDgPuvEhopRN7IDYdeN3eDkXIoQFbRht5sS1vUYVcitFI2d9Ld6Mogg/exec" data-sending="Odosiela sa…" data-ok="Ďakujeme. Správa je odoslaná, odpovieme vám e-mailom." data-err="Správu sa, žiaľ, nepodarilo odoslať. Napíšte nám, prosím, na slovak@praguelinguistics.com." data-big="Súbory sú príliš veľké. Priložte, prosím, spolu najviac 10 MB alebo nám ich pošlite e-mailom.">
+      <input type="hidden" name="lang" value="sk">
+      <input type="hidden" name="t" value="">
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="row2">
+        <div><label for="cf-name">Meno</label><input id="cf-name" name="name" type="text" autocomplete="name" maxlength="200" required></div>
+        <div><label for="cf-email">E-mail</label><input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      </div>
+      <div><label for="cf-msg">S čím vám môžeme pomôcť?</label><textarea id="cf-msg" name="message" maxlength="5000" required></textarea></div>
+      <div><label for="cf-files">Dokumenty (nepovinné)</label><input id="cf-files" name="files" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.tif,.tiff,.doc,.docx,.odt,.rtf" aria-describedby="cf-fhint"><p class="hint" id="cf-fhint">PDF, fotografie alebo súbory Word, najviac 5 súborov a spolu 10 MB. Priložením dokumentov výslovne súhlasíte s tým, že osobné údaje v nich vrátane citlivých údajov, napríklad o zdraví, spracujeme na prípravu ponuky a prekladu, ako to opisujú <a href="../ochrana-osobnych-udajov/">naše zásady ochrany osobných údajov</a>.</p></div>
+      <div class="actions"><button type="submit">Odoslať správu</button><p class="status" role="status" aria-live="polite"></p></div>
+      <p class="fine">Ako zaobchádzame s vašimi údajmi a dokumentmi: <a href="../ochrana-osobnych-udajov/">Zásady ochrany osobných údajov</a></p>
+    </form>
+    <p class="or">Môžete nám aj rovno napísať alebo zavolať:</p>
     <div class="lines">
       <a href="mailto:slovak@praguelinguistics.com?subject=Dopyt%20%E2%80%93%20genealogick%C3%BD%20preklad">slovak@praguelinguistics.com</a>
       <a href="tel:+420776168171">+420 776 168 171</a>
@@ -167,8 +181,44 @@
         <p>Zapísaná v obchodnom registri vedenom Mestským súdom v Prahe, oddiel C, vložka 365714</p>
       </div>
     </div>
-    <div class="legal">© 2026 Prague Linguistics, s.r.o. Všetky práva vyhradené.</div>
+    <div class="legal">© 2026 Prague Linguistics, s.r.o. Všetky práva vyhradené. · <a class="pol" href="../ochrana-osobnych-udajov/">Zásady ochrany osobných údajov</a></div>
   </div>
 </footer>
+<script>
+(function () {
+  var f = document.querySelector('.cform');
+  if (!f || !window.fetch || !window.FileReader || !window.Promise) return;
+  var s = f.querySelector('.status'), b = f.querySelector('button'), MAX = 10 * 1024 * 1024;
+  function el(n) { return f.elements.namedItem(n); }
+  el('t').value = Date.now();
+  function read(file) {
+    return new Promise(function (res, rej) {
+      var r = new FileReader();
+      r.onload = function () { res({ name: file.name, type: file.type || 'application/octet-stream', data: String(r.result).split(',')[1] || '' }); };
+      r.onerror = rej;
+      r.readAsDataURL(file);
+    });
+  }
+  function show(cls, msg) { s.className = 'status' + (cls ? ' ' + cls : ''); s.textContent = msg; }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var list = el('files') ? Array.prototype.slice.call(el('files').files) : [];
+    var total = list.reduce(function (a, x) { return a + x.size; }, 0);
+    if (list.length > 5 || total > MAX) { show('err', f.dataset.big); return; }
+    b.disabled = true; show('', f.dataset.sending);
+    Promise.all(list.map(read)).then(function (files) {
+      var d = { lang: el('lang').value, page: location.pathname, t: el('t').value, website: el('website').value,
+                name: el('name').value, email: el('email').value, message: el('message').value, files: files };
+      return fetch(f.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) });
+    }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) throw new Error('not ok');
+        f.reset(); el('t').value = Date.now(); show('ok', f.dataset.ok);
+      })
+      .catch(function () { show('err', f.dataset.err); })
+      .then(function () { b.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>
